@@ -1,0 +1,22 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略大模型权重 (必须忽略这些！否则推不上去)
+*.pth
+*.ckpt
+*.onnx
+*.weights
+sam_vit_*.pth
+
+# 忽略数据集和视频结果
+dataset/
+result/
+*.mp4
+*.avi
+*.nii.gz
+*.dcm
+
+# 忽略 IDE 配置
+.idea/
+.vscode/
